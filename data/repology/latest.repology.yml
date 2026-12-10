@@ -23,6 +23,17 @@
     - xiangpingjiang1998@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: aliyunpan
+  visiblename: aliyunpan
+  version: 0.4.0
+  origversion: null
+  status: newest
+  summary: Command line client for Aliyun Drive
+  maintainers:
+    - xiangpingjiang1998@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: aliyunpan
   visiblename: aliyunpan
