@@ -37,7 +37,7 @@ Total: **19,907** lines of code across **156** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,150 · **Forks**: 396 · **Open issues**: 534 · **Contributors**: 8
+- **Stars**: 5,151 · **Forks**: 395 · **Open issues**: 534 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **19,907** lines of code across **156** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 1 | 2 | 1 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 2 | 4 | 1 |
-| 90d | 2026-09-22 | 0 | 0 | 2 | 3 | 5 | 1 |
-| last180d | 2026-06-24 | 1 | 1 | 2 | 4 | 7 | 3 |
-| 360d | 2025-12-26 | 3 | 2 | 2 | 17 | 13 | 37 |
-| last720d | 2024-12-31 | 6 | 3 | 2 | 55 | 18 | 101 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 1 | 2 | 1 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 2 | 4 | 1 |
+| 90d | 2026-09-23 | 0 | 0 | 2 | 3 | 5 | 1 |
+| last180d | 2026-06-25 | 1 | 1 | 2 | 4 | 7 | 3 |
+| 360d | 2025-12-27 | 3 | 2 | 2 | 17 | 13 | 37 |
+| last720d | 2025-01-01 | 6 | 3 | 2 | 54 | 18 | 101 |
 
 ## Release assets
 
@@ -85,6 +85,15 @@ Total: **19,907** lines of code across **156** files in the top 5 languages.
 | [aliyunpan-v0.4.0-windows-x64.zip](https://github.com/tickstep/aliyunpan/releases/download/v0.4.0/aliyunpan-v0.4.0-windows-x64.zip) | 6.9 MiB | `native/win/x64` |
 | [aliyunpan-v0.4.0-windows-x86.zip](https://github.com/tickstep/aliyunpan/releases/download/v0.4.0/aliyunpan-v0.4.0-windows-x86.zip) | 6.6 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/aliyunpan). **3** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.4.0` | ✅ latest |
+| Nix unstable | `0.4.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for aliyunpan lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `aliyunpan` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +103,4 @@ Install metadata for aliyunpan lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:04Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:29:51Z._
