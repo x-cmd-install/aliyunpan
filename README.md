@@ -37,7 +37,7 @@ Total: **19,907** lines of code across **156** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,152 · **Forks**: 395 · **Open issues**: 534 · **Contributors**: 8
+- **Stars**: 5,151 · **Forks**: 395 · **Open issues**: 534 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **19,907** lines of code across **156** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 2 | 4 | 1 |
-| 90d | 2026-09-26 | 0 | 0 | 2 | 3 | 5 | 1 |
-| last180d | 2026-06-28 | 1 | 1 | 2 | 4 | 7 | 3 |
-| 360d | 2025-12-30 | 3 | 2 | 2 | 17 | 13 | 37 |
-| last720d | 2025-01-04 | 6 | 3 | 2 | 54 | 18 | 100 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 2 | 4 | 1 |
+| 90d | 2026-09-27 | 0 | 0 | 2 | 3 | 5 | 1 |
+| last180d | 2026-06-29 | 1 | 1 | 2 | 4 | 7 | 3 |
+| 360d | 2025-12-31 | 3 | 2 | 2 | 17 | 13 | 37 |
+| last720d | 2025-01-05 | 6 | 3 | 2 | 53 | 18 | 99 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for aliyunpan lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:41:44Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:17Z._
